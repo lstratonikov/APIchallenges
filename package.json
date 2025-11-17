@@ -8,6 +8,8 @@
   },
   "scripts": {
     "test": "npx playwright test",
+    "test:positive": "npx playwright test --grep @positive",
+    "test:negative": "npx playwright test --grep @negative",
     "testUI": "npx playwright test --ui",
     "report": "npx playwright show-report",
     "allureFile": "npx allure awesome ./allure-results --single-file"
